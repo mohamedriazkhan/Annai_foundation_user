@@ -1,0 +1,459 @@
+status: exited
+stdout file: /figaro/tool-output/bash/1/stdout (93195 bytes)
+stderr file: /figaro/tool-output/bash/1/stderr (0 bytes)
+exit code: 0
+
+OUTPUT TRUNCATED: the head-and-tail previews below are INCOMPLETE; the middle is omitted. Complete output is saved at the stdout/stderr paths above. If your task depends on omitted content, you MUST use `read` on the relevant file and follow its continuation offsets through the required content before generating or changing code. Do not guess or infer omitted content from the preview. Reading with bash again can truncate again.
+
+--- stdout (head + tail; full output in file above) ---
+--- shader files ---
+src/lib/custom-effects/CodeComponentId_3f03519cd6fb9dd0902b984c6179893f45bedc85_8355.ts
+--- asset names/sizes ---
+0a0e6.png 289286
+0c888.png 1554884
+0e13f.svg 446
+147bf.png 66183
+16e7b.svg 326
+1adcd.svg 295
+20698.svg 1057
+27ad6.png 1862969
+28532.svg 778
+29417.svg 1101
+2b1cf.svg 571
+32211.png 62887
+348af.svg 528
+39e91.svg 239
+423a6.png 6259
+441c0.png 1682091
+4d812.png 922340
+4e023.svg 295
+51197.svg 582
+573e5.png 77588
+57ff6.svg 446
+5f087.svg 1525
+66697.svg 320
+6757c.png 57317
+6c21c.svg 197
+791d9.png 326546
+8467e.svg 412
+87a5d.png 62040
+8b746.png 36485
+8b956.png 50173
+8bfe6.svg 711
+8cf8b.png 48233
+8dbd3.svg 289
+8eb1b.svg 610
+9aa44.png 141614
+9d609.svg 1057
+a3392.png 14791
+a52e5.png 62754
+a7426.png 544194
+a7e0f.svg 610
+aa5f0.png 1608415
+b2ae5.png 13752
+b6b7f.png 378701
+b7572.svg 748
+bd6ce.svg 553
+c0f6c.png 129769
+c1266.svg 320
+c3854.svg 1589
+c3d49.png 53157
+c56ff.svg 911
+c5f0b.svg 326
+c6429.svg 242
+c9f26.png 8499
+cb3a5.png 134911
+cd64e.svg 1101
+cd6c2.svg 320
+cf253.png 15231
+d0f20.png 499524
+d3145.svg 1097
+d357e.svg 748
+d6825.png 4397946
+de32b.png 1825065
+e85cb.svg 446
+f03ac.svg 314
+f0ff6.svg 607
+f301f.svg 239
+f9556.svg 326
+f9c4e.svg 500
+fa1e3.svg 320
+fbb0f.svg 326
+--- design code asset constants and text lines ---
+### .figma/design-context/home/design_context.tsx
+1:const assetPathPrefix = "./assets";
+2:const imgMenu = `${assetPathPrefix}/fa1e3.svg`;
+3:const imgChrome = `${assetPathPrefix}/51197.svg`;
+4:const imgSize48 = `${assetPathPrefix}/d3145.svg`;
+5:const imgSize49 = `${assetPathPrefix}/c56ff.svg`;
+6:const imgSize50 = `${assetPathPrefix}/f9c4e.svg`;
+7:const imgWhatWeDoIcon = `${assetPathPrefix}/8cf8b.png`;
+8:const imgMainImage11 = `${assetPathPrefix}/4d812.png`;
+9:const imgHelpingHandsSupportAndGrowthBackground = `${assetPathPrefix}/aa5f0.png`;
+10:const imgAnnaiFoundationSuppliedLogo = `${assetPathPrefix}/c0f6c.png`;
+11:const imgImagesRemovebgPreview31 = `${assetPathPrefix}/8b956.png`;
+12:const imgRectangle12 = `${assetPathPrefix}/0c888.png`;
+13:const imgRectangle13 = `${assetPathPrefix}/441c0.png`;
+14:const imgRectangle22 = `${assetPathPrefix}/de32b.png`;
+15:const imgImage011 = `${assetPathPrefix}/d0f20.png`;
+16:const imgRectangle27 = `${assetPathPrefix}/0a0e6.png`;
+17:const imgRectangle28 = `${assetPathPrefix}/9aa44.png`;
+18:const imgRectangle29 = `${assetPathPrefix}/791d9.png`;
+19:const imgSocialWelfare1 = `${assetPathPrefix}/b6b7f.png`;
+20:const imgCommunityDevelopment1 = `${assetPathPrefix}/a7426.png`;
+21:const imgIcon1 = `${assetPathPrefix}/87a5d.png`;
+22:const imgIcon11 = `${assetPathPrefix}/32211.png`;
+23:const imgIcon31 = `${assetPathPrefix}/6757c.png`;
+24:const imgIcon21 = `${assetPathPrefix}/8b746.png`;
+25:const imgSadRemovebgPreview1 = `${assetPathPrefix}/c3d49.png`;
+26:const imgGalleryIcon = `${assetPathPrefix}/cf253.png`;
+27:const imgPhoneIcon = `${assetPathPrefix}/a52e5.png`;
+28:const imgVolunteerIcon = `${assetPathPrefix}/b2ae5.png`;
+29:const imgHomeIcon1 = `${assetPathPrefix}/423a6.png`;
+30:const imgImagesRemovebgPreview11 = `${assetPathPrefix}/a3392.png`;
+31:const imgLogo = `${assetPathPrefix}/cb3a5.png`;
+32:const imgDownloadRemovebgPreview3 = `${assetPathPrefix}/c9f26.png`;
+33:const imgWhatWeDoIcon1 = `${assetPathPrefix}/573e5.png`;
+34:const imgPolygon1 = `${assetPathPrefix}/f03ac.svg`;
+35:const imgPolygon2 = `${assetPathPrefix}/8dbd3.svg`;
+36:const imgPolygon3 = `${assetPathPrefix}/6c21c.svg`;
+37:const imgRectangle26 = `${assetPathPrefix}/28532.svg`;
+38:const imgRectangle9 = `${assetPathPrefix}/c6429.svg`;
+39:const imgRectangle2 = `${assetPathPrefix}/39e91.svg`;
+44:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMenu} />
+52:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgChrome} />
+65:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize48} />
+78:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize49} />
+91:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize50} />
+98:    <div className="overflow-clip relative rounded-[20px] size-full" data-node-id="1:2312" style={{ backgroundImage: "linear-gradient(90deg, rgba(248, 229, 217, 0.7) 0%, rgba(248, 229, 217, 0.7) 100%), linear-gradient(90deg, rgb(235, 211, 197) 0%, rgb(235, 211, 197) 100%)" }} data-name="home page">
+100:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgPolygon1} />
+103:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgPolygon2} />
+106:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgPolygon3} />
+109:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgWhatWeDoIcon} />
+122:      <p className="[word-break:break-word] absolute font-['Times_New_Roman:Regular'] h-[203px] leading-[normal] left-[calc(50%-447px)] not-italic text-[24px] text-black text-justify top-[425px] w-[639px]" data-node-id="1:2319">
+125:      <p className="[word-break:break-word] absolute font-['Times_New_Roman:Regular'] leading-[normal] left-[calc(50%-432px)] not-italic text-[50px] text-justify text-white top-[330px] w-[645px]" data-node-id="1:2320">
+129:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMainImage11} />
+133:          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle26} />
+137:            <p className="[word-break:break-word] font-['Times_New_Roman:Bold'] h-[22.308px] leading-[normal] not-italic relative text-[24px] text-center text-white w-[208.245px]">Our Commitment</p>
+142:        <img alt="" className="absolute inset-0 max-w-none object-cover opacity-60 pointer-events-none rounded-[20px] size-full" src={imgHelpingHandsSupportAndGrowthBackground} />
+146:        <p className="leading-[normal]">What We Do</p>
+149:        <p className="font-['Times_New_Roman:Bold'] leading-[normal] mb-0 text-[20px]">{`Health & Emergency    Services`}</p>
+150:        <p className="leading-[normal] text-[20px]">Covers: Emergency Ambulance Service, Health Care, Disaster Response</p>
+153:        <p className="leading-[normal] mb-0 text-balance">{`Civic Empowerment & Advocacy Covers:`}</p>
+154:        <p className="mb-0 text-balance">
+158:        <p className="font-['Times_New_Roman:Regular'] leading-[normal] text-balance">{` Advocacy`}</p>
+161:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle9} />
+166:          <img alt="" className="absolute inset-0 max-w-none object-contain opacity-60 pointer-events-none size-full" src={imgAnnaiFoundationSuppliedLogo} />
+169:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[98px] not-italic text-[40px] text-black text-center top-[127px] whitespace-nowrap" data-node-id="1:2335">
+173:          <p className="leading-[normal]">+91 9500415161</p>
+175:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[102px] not-italic text-[40px] text-black text-center top-[234px] whitespace-nowrap" data-node-id="1:2337">
+183:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview31} />
+187:        <img alt="" className="absolute block inset-0 max-w-none size-full" height="336" src={imgRectangle12} width="1227" />
+190:        <p className="leading-[normal]">{`Recent works `}</p>
+194:          <img alt="" className="absolute max-w-none object-cover opacity-80 rounded-[30px] size-full" src={imgRectangle13} />
+201:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Regular'] leading-[normal] left-[688px] not-italic text-[20px] text-balance text-black text-center top-[1527px] w-[224px]" data-node-id="1:2349">
+212:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[175.5px] size-full" src={imgRectangle22} />
+217:      <p className="[word-break:break-word] absolute font-['Times_New_Roman:Regular'] leading-[normal] left-[311px] not-italic text-[60px] text-black top-[1035px] w-[1118px]" data-node-id="1:2361">
+220:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Regular'] h-[31px] leading-[normal] left-[822.5px] not-italic text-[27px] text-balance text-black text-center top-[1149px] w-[1209px]" data-node-id="1:2362">
+229:        <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] leading-[normal] left-[768px] not-italic text-[20px] text-black top-[1236px] whitespace-nowrap" data-node-id="1:2365">{`call now `}</p>
+232:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-tl-[20px] rounded-tr-[20px] size-full" src={imgImage011} />
+236:          <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src={imgAnnaiFoundationSuppliedLogo} />
+239:        <p className="[word-break:break-word] absolute font-['Inter:Semi_Bold'] font-semibold leading-[22px] left-[72px] not-italic text-[#731330] text-[14px] top-[163px] tracking-[2.6px] w-[580px]" data-node-id="1:2370">
+242:        <p className="[word-break:break-word] absolute font-['Inter:Semi_Bold'] font-semibold leading-[72px] left-[72px] not-italic text-[#731330] text-[60px] top-[244px] w-[700px]" data-node-id="1:2371">
+245:        <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[34px] left-[75px] not-italic text-[#854559] text-[22px] top-[340px] w-[610px]" data-node-id="1:2372">
+249:          <p className="font-['Times_New_Roman:Bold'] leading-[normal] mb-0 text-[20px] text-balance">{` Social Welfare & Livelihood Support`}</p>
+250:          <p className="leading-[normal] text-[20px]">{`Covers: Social Welfare, Livelihood   Support, Child Welfare`}</p>
+258:          <p className="leading-[normal]">{`view more `}</p>
+261:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle27} />
+265:            <img alt="" className="absolute h-[136.98%] left-0 max-w-none top-[-18.33%] w-full" src={imgRectangle28} />
+269:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgRectangle29} />
+273:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-tl-[20px] rounded-tr-[20px] size-full" src={imgSocialWelfare1} />
+276:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-tl-[20px] rounded-tr-[20px] size-full" src={imgCommunityDevelopment1} />
+279:        <p className="leading-[normal]">Changing Lives Through Our Work</p>
+282:        <p className="leading-[normal] mb-0">Explore our comprehensive programs designed to uplift communities through health, welfare, and empowerment. From emergency medical services to sustainable community development, our initiatives drive meaningful change.</p>
+### .figma/design-context/programs/design_context.tsx
+1:const assetPathPrefix = "./assets";
+2:const imgMenu = `${assetPathPrefix}/fa1e3.svg`;
+3:const imgChrome = `${assetPathPrefix}/51197.svg`;
+4:const imgSize48 = `${assetPathPrefix}/d3145.svg`;
+5:const imgSize49 = `${assetPathPrefix}/c56ff.svg`;
+6:const imgSize50 = `${assetPathPrefix}/f9c4e.svg`;
+7:const imgAnnaiFoundationSuppliedLogo = `${assetPathPrefix}/c0f6c.png`;
+8:const imgImagesRemovebgPreview31 = `${assetPathPrefix}/8b956.png`;
+9:const imgLogo = `${assetPathPrefix}/cb3a5.png`;
+10:const imgGalleryIcon = `${assetPathPrefix}/cf253.png`;
+11:const imgPhoneIcon = `${assetPathPrefix}/a52e5.png`;
+12:const imgVolunteerIcon = `${assetPathPrefix}/b2ae5.png`;
+13:const imgHomeIcon1 = `${assetPathPrefix}/423a6.png`;
+14:const imgImagesRemovebgPreview11 = `${assetPathPrefix}/a3392.png`;
+15:const imgDownloadRemovebgPreview2 = `${assetPathPrefix}/c9f26.png`;
+16:const imgWhatWeDoIcon = `${assetPathPrefix}/573e5.png`;
+17:const imgPolygon2 = `${assetPathPrefix}/1adcd.svg`;
+18:const imgPolygon1 = `${assetPathPrefix}/4e023.svg`;
+19:const imgRectangle2 = `${assetPathPrefix}/39e91.svg`;
+24:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMenu} />
+32:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgChrome} />
+45:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize48} />
+58:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize49} />
+71:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize50} />
+78:    <div className="relative size-full" data-node-id="1:2469" style={{ backgroundImage: "linear-gradient(90deg, rgba(235, 211, 197, 0.2) 0%, rgba(235, 211, 197, 0.2) 100%), linear-gradient(90deg, rgb(248, 229, 217) 0%, rgb(248, 229, 217) 100%)" }} data-name="program page">
+80:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgPolygon2} />
+83:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgPolygon1} />
+86:        <p className="leading-[normal]">{`Recent works `}</p>
+91:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[815px] not-italic text-[30px] text-black text-center top-[1489px] whitespace-nowrap" data-node-id="1:2476">{`Reference image `}</p>
+100:          <img alt="" className="absolute inset-0 max-w-none object-contain opacity-60 pointer-events-none size-full" src={imgAnnaiFoundationSuppliedLogo} />
+103:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[91px] not-italic text-[40px] text-black text-center top-[124px] whitespace-nowrap" data-node-id="1:2486">
+107:          <p className="leading-[normal]">+91 9500415161</p>
+109:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[95px] not-italic text-[40px] text-black text-center top-[231px] whitespace-nowrap" data-node-id="1:2488">
+117:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview31} />
+119:        <p className="-translate-x-1/2 [word-break:break-word] absolute bg-clip-text bg-gradient-to-r font-['Times_New_Roman:Bold'] from-[#fb00ff] h-[69px] leading-[normal] left-[243.5px] not-italic text-[60px] text-[transparent] text-center to-[#f7ff00] top-[10px] w-[453px]" data-node-id="1:2494">
+123:          <p className="[text-underline-position:from-font] decoration-from-font decoration-solid leading-[normal] underline">annaifoundationkarai@gmail.com</p>
+125:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] h-[46px] leading-[normal] left-[146.5px] not-italic text-[40px] text-black text-center top-[334px] w-[265px]" data-node-id="1:2496">
+129:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[416px] not-italic text-[30px] text-black text-center top-[1489px] whitespace-nowrap" data-node-id="1:2497">{`Reference image `}</p>
+130:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[1215px] not-italic text-[30px] text-black text-center top-[1489px] whitespace-nowrap" data-node-id="1:2498">{`Reference image `}</p>
+131:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[815px] not-italic text-[30px] text-black text-center top-[2111px] whitespace-nowrap" data-node-id="1:2499">{`Reference image `}</p>
+132:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[416px] not-italic text-[30px] text-black text-center top-[2111px] whitespace-nowrap" data-node-id="1:2500">{`Reference image `}</p>
+133:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[1215px] not-italic text-[30px] text-black text-center top-[2111px] whitespace-nowrap" data-node-id="1:2501">{`Reference image `}</p>
+135:        <p className="leading-[normal] whitespace-pre">{`view More   `}</p>
+138:        <p className="leading-[normal]">{`upcoming events `}</p>
+141:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Abel:Regular'] leading-[normal] left-[854px] not-italic text-[40px] text-center text-white top-[990px] whitespace-nowrap" data-node-id="1:2505">
+150:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview31} />
+154:          <img alt="" className="absolute h-full left-0 max-w-none top-0 w-[105.77%]" src={imgLogo} />
+158:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle2} />
+174:        <p className="leading-[normal] mb-0">Gallery</p>
+175:        <p className="leading-[normal]">{` `}</p>
+178:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgGalleryIcon} />
+180:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[30px] leading-[normal] left-[86px] not-italic text-[20px] text-white top-[763px] w-[99px]" data-node-id="1:2521">{`Contact us `}</p>
+182:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[250px] size-full" src={imgPhoneIcon} />
+184:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[29px] leading-[normal] left-[89.76px] not-italic text-[20px] text-white top-[608px] w-[87.239px]" data-node-id="1:2523">
+188:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgVolunteerIcon} />
+191:        <div className="absolute border border-solid border-white h-[52px] left-[9px] rounded-[50px] top-[238px] w-[188px]" data-node-id="1:2526" style={{ backgroundImage: "linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 100%), linear-gradient(90deg, rgba(217, 217, 217, 0) 0%, rgba(217, 217, 217, 0) 100%)" }} data-name="Rectangle 2.1" />
+192:        <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[30px] leading-[normal] left-[93px] not-italic text-[20px] text-white top-[253px] w-[99px]" data-node-id="1:2527">{`Home `}</p>
+194:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHomeIcon1} />
+199:          <div className="absolute border border-black border-solid h-[52px] left-[9px] rounded-[50px] top-[318px] w-[188px]" data-node-id="1:2531" style={{ backgroundImage: "linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%), linear-gradient(90deg, rgba(217, 217, 217, 0) 0%, rgba(217, 217, 217, 0) 100%)" }} data-name="Rectangle 2.1" />
+200:          <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[30px] leading-[normal] left-[80px] not-italic text-[20px] text-black top-[329px] w-[99px]" data-node-id="1:2532">
+205:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] leading-[normal] left-[71px] not-italic text-[20px] text-white top-[476px] whitespace-nowrap" data-node-id="1:2533">{`Donate `}</p>
+207:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview11} />
+210:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[24px] leading-[normal] left-[60px] not-italic text-[20px] text-white top-[537px] w-[135px]" data-node-id="1:2536">{`Success stories `}</p>
+212:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgDownloadRemovebgPreview2} />
+215:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] leading-[normal] left-[calc(50%-644px)] not-italic text-[20px] text-white top-[401px] whitespace-nowrap" data-node-id="1:2539">
+219:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[100px] size-full" src={imgWhatWeDoIcon} />
+### .figma/design-context/all-programs/design_context.tsx
+1:const assetPathPrefix = "./assets";
+2:const imgMenu = `${assetPathPrefix}/fa1e3.svg`;
+3:const imgChrome = `${assetPathPrefix}/51197.svg`;
+4:const imgSize48 = `${assetPathPrefix}/d3145.svg`;
+5:const imgSize49 = `${assetPathPrefix}/c56ff.svg`;
+6:const imgSize50 = `${assetPathPrefix}/f9c4e.svg`;
+7:const imgAnnaiFoundationSuppliedLogo = `${assetPathPrefix}/c0f6c.png`;
+8:const imgImagesRemovebgPreview31 = `${assetPathPrefix}/8b956.png`;
+9:const imgLogo = `${assetPathPrefix}/cb3a5.png`;
+10:const imgWhatWeDoIcon = `${assetPathPrefix}/573e5.png`;
+11:const imgGalleryIcon = `${assetPathPrefix}/cf253.png`;
+12:const imgPhoneIcon = `${assetPathPrefix}/a52e5.png`;
+13:const imgVolunteerIcon = `${assetPathPrefix}/b2ae5.png`;
+14:const imgHomeIcon1 = `${assetPathPrefix}/423a6.png`;
+15:const imgImagesRemovebgPreview11 = `${assetPathPrefix}/a3392.png`;
+16:const imgDownloadRemovebgPreview1 = `${assetPathPrefix}/c9f26.png`;
+17:const imgRectangle2 = `${assetPathPrefix}/39e91.svg`;
+22:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMenu} />
+30:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgChrome} />
+43:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize48} />
+56:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize49} />
+69:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize50} />
+80:          <img alt="" className="absolute inset-0 max-w-none object-contain opacity-60 pointer-events-none size-full" src={imgAnnaiFoundationSuppliedLogo} />
+83:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[91px] not-italic text-[40px] text-black text-center top-[124px] whitespace-nowrap" data-node-id="1:2881">
+87:          <p className="leading-[normal]">+91 9500415161</p>
+89:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[95px] not-italic text-[40px] text-black text-center top-[231px] whitespace-nowrap" data-node-id="1:2883">
+97:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview31} />
+99:        <p className="-translate-x-1/2 [word-break:break-word] absolute bg-clip-text bg-gradient-to-r font-['Times_New_Roman:Bold'] from-[#fb00ff] h-[69px] leading-[normal] left-[218.5px] not-italic text-[60px] text-[transparent] text-center to-[#f7ff00] top-[10px] w-[453px]" data-node-id="1:2889">
+103:          <p className="[text-underline-position:from-font] decoration-from-font decoration-solid leading-[normal] underline">annaifoundationkarai@gmail.com</p>
+105:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] h-[46px] leading-[normal] left-[132.5px] not-italic text-[40px] text-black text-center top-[335px] w-[265px]" data-node-id="1:2891">
+113:          <p className="leading-[normal] whitespace-pre">{`view  `}</p>
+126:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[421px] not-italic text-[30px] text-black text-center top-[589px] whitespace-nowrap" data-node-id="1:2906">{`Reference image `}</p>
+127:      <p className="-translate-x-1/2 [word-break:break-word] absolute bg-clip-text font-['Aclonica:Regular'] leading-[normal] left-[793.5px] not-italic text-[55px] text-[transparent] text-center top-[233px] whitespace-nowrap" data-node-id="1:2907" style={{ backgroundImage: "linear-gradient(179.10189887680002deg, rgb(0, 255, 255) 5.761%, rgb(255, 0, 0) 77.982%)" }}>{`All programs `}</p>
+128:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[826px] not-italic text-[30px] text-black text-center top-[591px] whitespace-nowrap" data-node-id="1:2908">{`Reference image `}</p>
+129:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[1227px] not-italic text-[30px] text-black text-center top-[591px] whitespace-nowrap" data-node-id="1:2909">{`Reference image `}</p>
+130:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[413px] not-italic text-[30px] text-black text-center top-[1197px] whitespace-nowrap" data-node-id="1:2910">{`Reference image `}</p>
+131:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[796px] not-italic text-[30px] text-black text-center top-[1197px] whitespace-nowrap" data-node-id="1:2911">{`Reference image `}</p>
+132:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[1190px] not-italic text-[30px] text-black text-center top-[1197px] whitespace-nowrap" data-node-id="1:2912">{`Reference image `}</p>
+133: 
+
+[truncated: omitted lines 272-580 (42066 bytes, bytes 25565-67630)]
+
+t-white top-[608px] w-[87.239px]" data-node-id="1:3380">
+168:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgVolunteerIcon} />
+172:        <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] leading-[normal] left-[calc(50%-640px)] not-italic text-[20px] text-white top-[411px] whitespace-nowrap" data-node-id="1:3384">
+176:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[100px] size-full" src={imgWhatWeDoIcon} />
+180:        <div className="absolute border border-solid border-white h-[52px] left-[9px] rounded-[50px] top-[238px] w-[188px]" data-node-id="1:3387" style={{ backgroundImage: "linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 100%), linear-gradient(90deg, rgba(217, 217, 217, 0) 0%, rgba(217, 217, 217, 0) 100%)" }} data-name="Rectangle 2.1" />
+181:        <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[30px] leading-[normal] left-[93px] not-italic text-[20px] text-white top-[253px] w-[99px]" data-node-id="1:3388">{`Home `}</p>
+183:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHomeIcon1} />
+189:          <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[30px] leading-[normal] left-[80px] not-italic text-[20px] text-white top-[329px] w-[99px]" data-node-id="1:3393">
+194:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] leading-[normal] left-[71px] not-italic text-[20px] text-white top-[476px] whitespace-nowrap" data-node-id="1:3394">{`Donate `}</p>
+196:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview11} />
+199:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[24px] leading-[normal] left-[58px] not-italic text-[20px] text-white top-[538px] w-[135px]" data-node-id="1:3397">{`Success stories `}</p>
+201:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgDownloadRemovebgPreview1} />
+### .figma/design-context/volunteer/design_context.tsx
+1:const assetPathPrefix = "./assets";
+2:const imgMenu = `${assetPathPrefix}/fa1e3.svg`;
+3:const imgChrome = `${assetPathPrefix}/51197.svg`;
+4:const imgSize48 = `${assetPathPrefix}/d3145.svg`;
+5:const imgSize49 = `${assetPathPrefix}/c56ff.svg`;
+6:const imgSize50 = `${assetPathPrefix}/f9c4e.svg`;
+7:const imgVoluunteerApplicationPage = `${assetPathPrefix}/de32b.png`;
+8:const imgAnnaiFoundationSuppliedLogo = `${assetPathPrefix}/c0f6c.png`;
+9:const imgImagesRemovebgPreview31 = `${assetPathPrefix}/8b956.png`;
+10:const imgLogo = `${assetPathPrefix}/cb3a5.png`;
+11:const imgGalleryIcon = `${assetPathPrefix}/cf253.png`;
+12:const imgPhoneIcon = `${assetPathPrefix}/a52e5.png`;
+13:const imgVolunteerIcon = `${assetPathPrefix}/b2ae5.png`;
+14:const imgWhatWeDoIcon = `${assetPathPrefix}/573e5.png`;
+15:const imgHomeIcon1 = `${assetPathPrefix}/423a6.png`;
+16:const imgImagesRemovebgPreview11 = `${assetPathPrefix}/a3392.png`;
+17:const imgDownloadRemovebgPreview1 = `${assetPathPrefix}/c9f26.png`;
+18:const imgEllipse1 = `${assetPathPrefix}/2b1cf.svg`;
+19:const imgEllipse2 = `${assetPathPrefix}/348af.svg`;
+20:const imgRectangle2 = `${assetPathPrefix}/39e91.svg`;
+25:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMenu} />
+33:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgChrome} />
+46:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize48} />
+59:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize49} />
+72:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize50} />
+83:          <img alt="" className="absolute h-full left-[-281%] max-w-none top-0 w-[636.85%]" src={imgVoluunteerApplicationPage} />
+89:          <img alt="" className="absolute inset-0 max-w-none object-contain opacity-60 pointer-events-none size-full" src={imgAnnaiFoundationSuppliedLogo} />
+92:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[91px] not-italic text-[40px] text-black text-center top-[124px] whitespace-nowrap" data-node-id="1:3404">
+96:          <p className="leading-[normal]">+91 9500415161</p>
+98:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[95px] not-italic text-[40px] text-black text-center top-[231px] whitespace-nowrap" data-node-id="1:3406">
+106:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview31} />
+108:        <p className="-translate-x-1/2 [word-break:break-word] absolute bg-clip-text bg-gradient-to-r font-['Times_New_Roman:Bold'] from-[#fb00ff] h-[69px] leading-[normal] left-[243.5px] not-italic text-[60px] text-[transparent] text-center to-[#f7ff00] top-[10px] w-[453px]" data-node-id="1:3412">
+112:          <p className="[text-underline-position:from-font] decoration-from-font decoration-solid leading-[normal] underline">annaifoundationkarai@gmail.com</p>
+114:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] h-[46px] leading-[normal] left-[146.5px] not-italic text-[40px] text-black text-center top-[335px] w-[265px]" data-node-id="1:3414">
+122:          <p className="leading-[normal] whitespace-pre">{`view  `}</p>
+125:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Aboreto:Regular'] leading-[normal] left-[778.5px] not-italic text-[#ff8d28] text-[70px] text-center top-[248px] w-[747px]" data-node-id="1:3419">
+128:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Abel:Regular'] leading-[normal] left-[789.5px] not-italic text-[60px] text-black text-center top-[339px] tracking-[12px] whitespace-nowrap" data-node-id="1:3420">
+131:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] leading-[0] left-[762.5px] not-italic text-[20px] text-black text-center top-[521px] whitespace-nowrap" data-node-id="1:3421">
+136:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse1} />
+139:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse2} />
+142:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse2} />
+145:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse2} />
+148:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse2} />
+151:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse2} />
+154:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse2} />
+157:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse2} />
+160:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse2} />
+162:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] leading-[normal] left-[762.5px] not-italic text-[20px] text-center text-white top-[686px] whitespace-nowrap" data-node-id="1:3431">{`click to upload `}</p>
+163:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[381.5px] not-italic text-[20px] text-black text-center top-[945px] w-[99px]" data-node-id="1:3432">
+166:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[1179.5px] not-italic text-[20px] text-black text-center top-[1464px] w-[121px]" data-node-id="1:3433">
+169:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[819.5px] not-italic text-[20px] text-black text-center top-[1464px] w-[113px]" data-node-id="1:3434">
+172:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[394px] not-italic text-[20px] text-black text-center top-[1464px] w-[124px]" data-node-id="1:3435">
+175:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[1338px] not-italic text-[20px] text-black text-center top-[1347px] w-[26px]" data-node-id="1:3436">
+178:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[1253.5px] not-italic text-[20px] text-black text-center top-[1347px] w-[29px]" data-node-id="1:3437">
+181:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[29px] leading-[normal] left-[1298px] not-italic text-[20px] text-black text-center top-[1304px] w-[198px]" data-node-id="1:3438">
+184:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[1085.5px] not-italic text-[20px] text-black text-center top-[1347px] w-[59px]" data-node-id="1:3439">
+187:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[955.5px] not-italic text-[20px] text-black text-center top-[1347px] w-[91px]" data-node-id="1:3440">
+190:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[820.5px] not-italic text-[20px] text-black text-center top-[1347px] w-[67px]" data-node-id="1:3441">
+193:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[29px] leading-[normal] left-[803.5px] not-italic text-[20px] text-black text-center top-[1290px] w-[133px]" data-node-id="1:3442">
+196:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[610.5px] not-italic text-[20px] text-black text-center top-[1347px] w-[105px]" data-node-id="1:3443">
+199:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[479px] not-italic text-[20px] text-black text-center top-[1347px] w-[62px]" data-node-id="1:3444">
+202:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[379px] not-italic text-[20px] text-black text-center top-[1347px] w-[42px]" data-node-id="1:3445">
+205:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[29px] leading-[normal] left-[370.5px] not-italic text-[20px] text-black text-center top-[1290px] w-[77px]" data-node-id="1:3446">
+208:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[1104.5px] not-italic text-[20px] text-black text-center top-[1138px] w-[47px]" data-node-id="1:3447">
+211:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[751.5px] not-italic text-[20px] text-black text-center top-[1138px] w-[145px]" data-node-id="1:3448">{`Mother's Name *`}</p>
+212:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[400px] not-italic text-[20px] text-black text-center top-[1138px] w-[136px]" data-node-id="1:3449">{`Father's Name *`}</p>
+213:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[1101.5px] not-italic text-[20px] text-black text-center top-[945px] w-[61px]" data-node-id="1:3450">
+216:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[773.5px] not-italic text-[20px] text-black text-center top-[945px] w-[145px]" data-node-id="1:3451">
+219:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] h-[28px] leading-[normal] left-[423px] not-italic text-[20px] text-black text-center top-[1638px] w-[182px]" data-node-id="1:3452">
+233:      <p className="[word-break:break-word] absolute font-['Times_New_Roman:Regular'] leading-[normal] left-[700px] not-italic text-[40px] text-black top-[1982px] whitespace-nowrap" data-node-id="1:3464">{`Send Enquire `}</p>
+240:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview31} />
+244:          <img alt="" className="absolute h-full left-0 max-w-none top-0 w-[105.77%]" src={imgLogo} />
+248:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle2} />
+264:        <p className="leading-[normal] mb-0">Gallery</p>
+265:        <p className="leading-[normal]">{` `}</p>
+268:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgGalleryIcon} />
+270:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[30px] leading-[normal] left-[86px] not-italic text-[20px] text-white top-[763px] w-[99px]" data-node-id="1:3480">{`Contact us `}</p>
+272:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[250px] size-full" src={imgPhoneIcon} />
+274:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[29px] leading-[normal] left-[89.76px] not-italic text-[20px] text-black top-[608px] w-[87.239px]" data-node-id="1:3482">
+278:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgVolunteerIcon} />
+282:        <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] leading-[normal] left-[calc(50%-640px)] not-italic text-[20px] text-white top-[411px] whitespace-nowrap" data-node-id="1:3486">
+286:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[100px] size-full" src={imgWhatWeDoIcon} />
+290:        <div className="absolute border border-solid border-white h-[52px] left-[9px] rounded-[50px] top-[238px] w-[188px]" data-node-id="1:3489" style={{ backgroundImage: "linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 100%), linear-gradient(90deg, rgba(217, 217, 217, 0) 0%, rgba(217, 217, 217, 0) 100%)" }} data-name="Rectangle 2.1" />
+291:        <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[30px] leading-[normal] left-[93px] not-italic text-[20px] text-white top-[253px] w-[99px]" data-node-id="1:3490">{`Home `}</p>
+293:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHomeIcon1} />
+299:          <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[30px] leading-[normal] left-[80px] not-italic text-[20px] text-white top-[329px] w-[99px]" data-node-id="1:3495">
+304:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] leading-[normal] left-[71px] not-italic text-[20px] text-white top-[476px] whitespace-nowrap" data-node-id="1:3496">{`Donate `}</p>
+306:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview11} />
+309:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[24px] leading-[normal] left-[58px] not-italic text-[20px] text-white top-[538px] w-[135px]" data-node-id="1:3499">{`Success stories `}</p>
+311:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgDownloadRemovebgPreview1} />
+### .figma/design-context/contact/design_context.tsx
+1:const assetPathPrefix = "./assets";
+2:const imgMenu = `${assetPathPrefix}/fa1e3.svg`;
+3:const imgChrome = `${assetPathPrefix}/51197.svg`;
+4:const imgSize48 = `${assetPathPrefix}/d3145.svg`;
+5:const imgSize49 = `${assetPathPrefix}/c56ff.svg`;
+6:const imgSize50 = `${assetPathPrefix}/f9c4e.svg`;
+9:const imgAnnaiFoundationSuppliedLogo = `${assetPathPrefix}/c0f6c.png`;
+10:const imgImagesRemovebgPreview31 = `${assetPathPrefix}/8b956.png`;
+11:const imgMapRaster = `${assetPathPrefix}/d6825.png`;
+12:const imgLogo = `${assetPathPrefix}/cb3a5.png`;
+13:const imgGalleryIcon = `${assetPathPrefix}/cf253.png`;
+14:const imgPhoneIcon = `${assetPathPrefix}/a52e5.png`;
+15:const imgVolunteerIcon = `${assetPathPrefix}/b2ae5.png`;
+16:const imgWhatWeDoIcon = `${assetPathPrefix}/573e5.png`;
+17:const imgHomeIcon1 = `${assetPathPrefix}/423a6.png`;
+18:const imgImagesRemovebgPreview11 = `${assetPathPrefix}/a3392.png`;
+19:const imgDownloadRemovebgPreview1 = `${assetPathPrefix}/c9f26.png`;
+20:const imgPhoneCall = `${assetPathPrefix}/c3854.svg`;
+21:const imgMapPin = `${assetPathPrefix}/8bfe6.svg`;
+22:const imgMail = `${assetPathPrefix}/bd6ce.svg`;
+23:const imgRectangle2 = `${assetPathPrefix}/39e91.svg`;
+28:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMenu} />
+36:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgChrome} />
+49:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize48} />
+62:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize49} />
+75:      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSize50} />
+87:          <img alt="" className="absolute inset-0 max-w-none object-contain opacity-60 pointer-events-none size-full" src={imgAnnaiFoundationSuppliedLogo} />
+90:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[91px] not-italic text-[40px] text-black text-center top-[124px] whitespace-nowrap" data-node-id="1:3506">
+94:          <p className="leading-[normal]">+91 9500415161</p>
+96:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[95px] not-italic text-[40px] text-black text-center top-[231px] whitespace-nowrap" data-node-id="1:3508">
+104:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview31} />
+106:        <p className="-translate-x-1/2 [word-break:break-word] absolute bg-clip-text bg-gradient-to-r font-['Times_New_Roman:Bold'] from-[#fb00ff] h-[69px] leading-[normal] left-[243.5px] not-italic text-[60px] text-[transparent] text-center to-[#f7ff00] top-[10px] w-[453px]" data-node-id="1:3514">
+110:          <p className="[text-underline-position:from-font] decoration-from-font decoration-solid leading-[normal] underline">annaifoundationkarai@gmail.com</p>
+112:        <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] h-[46px] leading-[normal] left-[146.5px] not-italic text-[40px] text-black text-center top-[334px] w-[265px]" data-node-id="1:3516">
+120:          <p className="leading-[normal] whitespace-pre">{`view  `}</p>
+126:      <p className="[word-break:break-word] absolute font-['Times_New_Roman:Regular'] leading-[normal] left-[712px] not-italic text-[40px] text-black top-[1515px] whitespace-nowrap" data-node-id="1:3524">{`Send Enquire `}</p>
+127:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] leading-[normal] left-[311.5px] not-italic text-[20px] text-black text-center top-[1003px] whitespace-nowrap" data-node-id="1:3525">
+130:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] leading-[normal] left-[339.5px] not-italic text-[20px] text-black text-center top-[1233px] whitespace-nowrap" data-node-id="1:3526">
+133:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] leading-[normal] left-[1107px] not-italic text-[20px] text-black text-center top-[1003px] whitespace-nowrap" data-node-id="1:3527">
+136:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Actor:Regular'] leading-[normal] left-[731px] not-italic text-[20px] text-black text-center top-[1003px] whitespace-nowrap" data-node-id="1:3528">{`Mobile Number `}</p>
+151:      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Times_New_Roman:Bold'] leading-[normal] left-[801.5px] not-italic text-[20px] text-center text-white top-[571px] whitespace-nowrap" data-node-id="1:3541">
+159:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgPhoneCall} />
+162:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMapPin} />
+165:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMail} />
+173:        <p className="[text-underline-position:from-font] cursor-pointer decoration-from-font decoration-solid leading-[normal] underline">+91 95004 15161</p>
+191:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMapRaster} />
+194:      <p className="[word-break:break-word] absolute bg-clip-text font-['Instrument_Serif:Italic'] italic leading-[normal] left-[621px] text-[80px] text-[transparent] top-[189px] whitespace-nowrap" data-node-id="1:3553" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 301 104' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(9.2155e-16 5.2 -15.05 3.1841e-16 150.5 52)'><stop stop-color='rgba(0,0,0,1)' offset='0'/><stop stop-color='rgba(6,6,6,1)' offset='0.0625'/><stop stop-color='rgba(13,13,13,1)' offset='0.125'/><stop stop-color='rgba(26,26,26,1)' offset='0.25'/><stop stop-color='rgba(51,51,51,1)' offset='0.5'/><stop stop-color='rgba(77,77,77,1)' offset='0.75'/><stop stop-color='rgba(102,102,102,1)' offset='1'/></radialGradient></defs></svg>\")" }}>
+203:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview31} />
+207:          <img alt="" className="absolute h-full left-0 max-w-none top-0 w-[105.77%]" src={imgLogo} />
+211:        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle2} />
+227:        <p className="leading-[normal] mb-0">Gallery</p>
+228:        <p className="leading-[normal]">{` `}</p>
+231:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgGalleryIcon} />
+233:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[30px] leading-[normal] left-[86px] not-italic text-[20px] text-black top-[763px] w-[99px]" data-node-id="1:3569">{`Contact us `}</p>
+235:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[250px] size-full" src={imgPhoneIcon} />
+237:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[29px] leading-[normal] left-[89.76px] not-italic text-[20px] text-white top-[608px] w-[87.239px]" data-node-id="1:3571">
+241:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgVolunteerIcon} />
+245:        <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] leading-[normal] left-[calc(50%-640px)] not-italic text-[20px] text-white top-[411px] whitespace-nowrap" data-node-id="1:3575">
+249:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[100px] size-full" src={imgWhatWeDoIcon} />
+253:        <div className="absolute border border-solid border-white h-[52px] left-[9px] rounded-[50px] top-[238px] w-[188px]" data-node-id="1:3578" style={{ backgroundImage: "linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 100%), linear-gradient(90deg, rgba(217, 217, 217, 0) 0%, rgba(217, 217, 217, 0) 100%)" }} data-name="Rectangle 2.1" />
+254:        <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[30px] leading-[normal] left-[93px] not-italic text-[20px] text-white top-[253px] w-[99px]" data-node-id="1:3579">{`Home `}</p>
+256:          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHomeIcon1} />
+262:          <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[30px] leading-[normal] left-[80px] not-italic text-[20px] text-white top-[329px] w-[99px]" data-node-id="1:3584">
+267:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] leading-[normal] left-[71px] not-italic text-[20px] text-white top-[476px] whitespace-nowrap" data-node-id="1:3585">{`Donate `}</p>
+269:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImagesRemovebgPreview11} />
+272:      <p className="[word-break:break-word] absolute font-['Tapestry:Regular'] h-[24px] leading-[normal] left-[58px] not-italic text-[20px] text-white top-[538px] w-[135px]" data-node-id="1:3588">{`Success stories `}</p>
+274:        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgDownloadRemovebgPreview1} />
+
+--- stderr ---
+
+
+Use `read` on the stdout/stderr paths above for the full output.
